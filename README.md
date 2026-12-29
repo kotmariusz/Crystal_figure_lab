@@ -4,8 +4,8 @@ Figures of crystals for a thesis or a paper, made in the browser, also on a phon
 long bonds may be, put several views and charts on one page, give it the size it needs in the document, and save it as a
 PDF, SVG or PNG. Files are read in the browser and are not sent anywhere.
 
-**[Open the page](https://kotmariusz.github.io/crystal_figure_lab/)**, or
-**[get the version that works without internet](https://kotmariusz.github.io/crystal_figure_lab/#guide-offline)**: one file, no
+**[Open the page](https://kotmariusz.github.io/Crystal_figure_lab/)**, or
+**[get the version that works without internet](https://kotmariusz.github.io/Crystal_figure_lab/#guide-offline)**: one file, no
 installation. It is free software under the [GNU General Public License](#licence).
 
 ![The studio with a figure of graphite: from the side, from above, and its bands](media/studio.png)
@@ -41,7 +41,7 @@ installation. It is free software under the [GNU General Public License](#licenc
 
 ## Open it
 
-- **On the internet:** <https://kotmariusz.github.io/crystal_figure_lab/>
+- **On the internet:** <https://kotmariusz.github.io/Crystal_figure_lab/>
 - **Without internet:** press *Offline version* at the top of the page and then *Save the page as one file*. If there are
   [releases](../../releases), they have the same file, `crystal_figure_lab.html`. Open it with a double click. It has everything
   inside, about 5 MB, and can be copied to any computer or passed on.
