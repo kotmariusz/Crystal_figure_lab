@@ -1,0 +1,39 @@
+data_Rutile
+# R. J. Swope, J. R. Smyth, A. C. Larson, Am. Mineral. 80, 448 (1995)
+_chemical_name_common Rutile
+_chemical_formula_structural TiO2
+_cell_length_a 4.5922
+_cell_length_b 4.5922
+_cell_length_c 2.9574
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_space_group_name_H-M_alt "P 42/m n m"
+_space_group_IT_number 136
+loop_
+_space_group_symop_operation_xyz
+'x, y, z'
+'-x, -y, -z'
+'-y+1/2, x+1/2, z+1/2'
+'x+1/2, -y+1/2, -z+1/2'
+'y+1/2, -x+1/2, -z+1/2'
+'-x+1/2, y+1/2, z+1/2'
+'-x, -y, z'
+'y, x, -z'
+'-y, -x, -z'
+'x, y, -z'
+'-y, -x, z'
+'y, x, z'
+'y+1/2, -x+1/2, z+1/2'
+'-x+1/2, y+1/2, -z+1/2'
+'-y+1/2, x+1/2, -z+1/2'
+'x+1/2, -y+1/2, z+1/2'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Ti1 Ti 0 0 0 1
+O1 O 0.304960 0.304960 0 1

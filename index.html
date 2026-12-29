@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<title>Crystal figure lab</title>
+<meta name="description" content="Publication figures of crystal structures as vector PDF and SVG, made in the browser from CIF, POSCAR, XYZ and GPAW files.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preload" href="fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin data-online>
+<link rel="stylesheet" href="css/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23004651'/%3E%3Cpath d='M7 9 16 17 25 9M7 25l9-8 9 8' stroke='%23a9d3d4' stroke-width='2.6' fill='none'/%3E%3Ccircle cx='16' cy='17' r='5.4' fill='%2339a3a8'/%3E%3Cg fill='%23ffcf45'%3E%3Ccircle cx='7' cy='9' r='3.7'/%3E%3Ccircle cx='25' cy='9' r='3.7'/%3E%3Ccircle cx='7' cy='25' r='3.7'/%3E%3Ccircle cx='25' cy='25' r='3.7'/%3E%3C/g%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#studio">Crystal figure lab</a>
+  <nav aria-label="Sections">
+    <a href="#studio">Studio</a>
+    <a href="#guide">Guide</a>
+    <a class="wide" href="#guide-offline" data-online>Offline version</a>
+  </nav>
+</header>
+<main id="view" tabindex="-1">
+  <p class="band">Loading the crystal and its page …</p>
+</main>
+<script>
+  // A browser that cannot run the scripts below should say so, instead of "Loading" for ever.
+  addEventListener('error', function (e) {
+    var p = document.querySelector('#view > .band');
+    if (p && !document.body.getAttribute('data-view') && (e.target === window || e.target.tagName === 'SCRIPT')) p.textContent = 'This page could not start. It needs a browser from 2023 or later, for example Chrome, Edge, Firefox or Safari.';
+  }, true);
+</script>
+<script data-online>
+  // A double click opens this file from disk, and then browsers do not load the modules below.
+  if (location.protocol === 'file:') {
+    document.body.setAttribute('data-view', 'disk');
+    document.querySelector('#view .band').innerHTML = 'Opened from disk, this file cannot load the other files of its folder. For use without internet there is a version in one file: '
+      + 'get it at <a href="https://kotmariusz.github.io/crystal_figure_lab/#guide-offline">kotmariusz.github.io/crystal_figure_lab</a>. '
+      + 'To try this folder itself, open a terminal in it, run <code>python -m http.server</code> (or <code>python3</code>) and go to <a href="http://localhost:8000">http://localhost:8000</a>.';
+  }
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

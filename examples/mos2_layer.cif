@@ -1,0 +1,35 @@
+data_MoS2_one_layer
+# One layer with a = 3.16 A and 3.17 A between the two planes of sulfur, as in the Band structure lab
+_chemical_name_common "MoS2, one layer"
+_chemical_formula_structural MoS2
+_cell_length_a 3.16
+_cell_length_b 3.16
+_cell_length_c 18.17
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 120
+_space_group_name_H-M_alt "P -6 m 2"
+_space_group_IT_number 187
+loop_
+_space_group_symop_operation_xyz
+'x, y, z'
+'-x+y, -x, -z'
+'-y, -x, -z'
+'-y, x-y, z'
+'-x+y, y, z'
+'x, x-y, z'
+'x, y, -z'
+'x, x-y, -z'
+'-x+y, y, -z'
+'-y, x-y, -z'
+'-x+y, -x, z'
+'-y, -x, z'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Mo1 Mo 0 0 0.5 1
+S1 S 0.6666666667 0.3333333333 0.587232 1
